@@ -1,0 +1,2 @@
+**What is MicroService:**
+The basic concept of a microservice is simple: it’s a small application that does one thing only, and does that one thing well. A microservice is a small component that is easily replaceable, independently developed, and independently deployable. A microservice cannot live alone, however — no microservice is an island — and it is part of a larger system, running and working alongside other microservices to accomplish what would normally be handled by one large standalone application.
